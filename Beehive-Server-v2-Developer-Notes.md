@@ -18,6 +18,6 @@ cd beehive-server/beehive-rabbitmq
 ./update-node-users
 ```
 
-Copy CA certificate located at `$BEEHIVE_ROOT/waggle/SSL/waggleca/cacert.pem`.
+Copy CA certificate `cacert.pem` located at `$BEEHIVE_ROOT/waggle/SSL/waggleca/`.
 
-Copy node key and cert located at `$BEEHIVE_ROOT/waggle/SSL/nodes/node_0000000000000001`.
+Copy node credentials `cert.pem` and `key.pem` located at `$BEEHIVE_ROOT/waggle/SSL/nodes/node_0000000000000001/`.
